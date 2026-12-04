@@ -1,0 +1,14 @@
+{
+  "name": "Study Outline",
+  "version": "3.6.2",
+  "repository": "tutivsoft-com/obsidian-theme-study-outline",
+  "checks": "python -B test_theme.py -v",
+  "result": "Passed",
+  "asset_sha256": {
+    "manifest.json": "a780a368651f1b9dd523156c1fe9946b965447bf913ffc5f85b5aa19c88b911f",
+    "theme.css": "64209ee7574dc1acbb27ccca65524c943337e1bd668b4d68048615bfe5154c90"
+  },
+  "checked_at": "2026-12-04T17:26:38.471152+00:00",
+  "community": "Publication pending",
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+}
