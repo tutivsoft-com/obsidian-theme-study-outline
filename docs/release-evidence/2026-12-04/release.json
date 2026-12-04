@@ -5,10 +5,58 @@
   "checks": "python -B test_theme.py -v",
   "result": "Passed",
   "asset_sha256": {
-    "manifest.json": "a780a368651f1b9dd523156c1fe9946b965447bf913ffc5f85b5aa19c88b911f",
-    "theme.css": "64209ee7574dc1acbb27ccca65524c943337e1bd668b4d68048615bfe5154c90"
+    "manifest.json": "667feee016febd92e62fc83a0dd74ae771ca02b5de5f60f3fe9f3cf24f8a8c03",
+    "theme.css": "90497c166b9bf39da297f09f05a96ba24217ee3dcc3bc86e71db54965f17b774"
   },
   "checked_at": "2026-12-04T17:26:38.471152+00:00",
   "community": "Publication pending",
-  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check.",
+  "preview": {
+    "kind": "theme",
+    "id": "study-outline",
+    "sha": "f65b36473c67a153e4590d8064381836e7232d6e",
+    "ref": "f65b36473c67a153e4590d8064381836e7232d6e",
+    "status": "Completed",
+    "observedAt": "2026-12-04T17:37:14.634Z",
+    "findings": []
+  },
+  "github_release_url": "https://github.com/tutivsoft-com/obsidian-theme-study-outline/releases/tag/3.6.2",
+  "public_tag": "3.6.2",
+  "public_candidate_commit": "f65b36473c67a153e4590d8064381836e7232d6e",
+  "github_published_at": "2026-12-04T17:41:45Z",
+  "downloaded_asset_sha256": {
+    "manifest.json": "667feee016febd92e62fc83a0dd74ae771ca02b5de5f60f3fe9f3cf24f8a8c03",
+    "theme.css": "90497c166b9bf39da297f09f05a96ba24217ee3dcc3bc86e71db54965f17b774"
+  },
+  "downloaded_assets_verified": true,
+  "state": "Verified Obsidian Community Current release",
+  "asset_verified_at": "2026-12-04T17:41:51.489264+00:00",
+  "public_listing": {
+    "url": "https://community.obsidian.md/themes/study-outline",
+    "version": "3.6.2",
+    "observed_at": "2026-12-04T17:54:44.616Z",
+    "screenshot_loaded": true,
+    "screenshot_dimensions": [
+      512,
+      288
+    ],
+    "obsidian_handoff_link_present": true
+  },
+  "description_correction": {
+    "change": "Removed stale planning-only wording. Report Print also names the shipped print stylesheet.",
+    "public_readback_at": "2026-12-04T17:58:30.183Z"
+  },
+  "final_audit": {
+    "kind": "theme",
+    "id": "study-outline",
+    "version": "3.6.2",
+    "sha": "f65b36473c67a153e4590d8064381836e7232d6e",
+    "status": "Completed",
+    "currentVersion": "3.6.2",
+    "observedAt": "2026-12-04T17:49:56.969Z",
+    "findings": []
+  },
+  "finding_dispositions": {},
+  "community_url": "https://community.obsidian.md/account/themes/study-outline",
+  "community_publication_confirmed": true
 }
