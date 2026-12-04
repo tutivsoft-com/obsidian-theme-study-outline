@@ -23,3 +23,7 @@ Find **Study Outline** in the Community themes browser under **Settings > Appear
 Run `python test_theme.py -v` with `tinycss2` and `cssselect2` installed. The checks cover stylesheet syntax, heading sizes, list marker styling, palette contrast, version metadata and local README links.
 
 See the [original design plan](PLAN.md) and the [MIT license](LICENSE).
+
+## Next source version
+
+Source version 3.6.3. Warning fixes and smoke checks use the next source [manifest](next-release/manifest.json) and [stylesheet](next-release/theme.css). The root installation files remain at published version 3.6.2. This next version is not published.

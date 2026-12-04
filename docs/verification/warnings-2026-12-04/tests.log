@@ -1,0 +1,11 @@
+test_editor_focus_outline_stays_clear_of_text (test_theme.ThemeTests.test_editor_focus_outline_stays_clear_of_text) ... ok
+test_heading_sizes_descend_without_relying_on_color (test_theme.ThemeTests.test_heading_sizes_descend_without_relying_on_color) ... ok
+test_list_markers_keep_native_hover_and_collapse_styles (test_theme.ThemeTests.test_list_markers_keep_native_hover_and_collapse_styles) ... ok
+test_manifest_and_source_version (test_theme.ThemeTests.test_manifest_and_source_version) ... ok
+test_readme_assets_exist_at_the_documented_paths (test_theme.ThemeTests.test_readme_assets_exist_at_the_documented_paths) ... ok
+test_text_and_component_borders_have_contrast_in_both_modes (test_theme.ThemeTests.test_text_and_component_borders_have_contrast_in_both_modes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.109s
+
+OK

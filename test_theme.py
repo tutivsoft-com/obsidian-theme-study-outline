@@ -8,6 +8,7 @@ from tinycss2 import parse_declaration_list, parse_stylesheet, serialize
 
 
 ROOT = Path(__file__).resolve().parent
+SOURCE_ROOT = ROOT / "next-release"
 VERSION = r"[0-9]+\.[0-9]+\.[0-9]+"
 
 
@@ -27,7 +28,7 @@ def contrast(foreground, background):
 
 class ThemeTests(unittest.TestCase):
     def setUp(self):
-        self.css = (ROOT / "theme.css").read_text(encoding="utf-8")
+        self.css = (SOURCE_ROOT / "theme.css").read_text(encoding="utf-8")
         self.rules = {}
         for rule in parse_stylesheet(self.css, skip_comments=True, skip_whitespace=True):
             self.assertEqual(rule.type, "qualified-rule", rule)
@@ -39,7 +40,7 @@ class ThemeTests(unittest.TestCase):
                 declarations[item.name] = serialize(item.value).strip()
 
     def test_manifest_and_source_version(self):
-        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        manifest = json.loads((SOURCE_ROOT / "manifest.json").read_text(encoding="utf-8"))
         for field in ("name", "version", "minAppVersion", "author"):
             self.assertTrue(manifest[field])
         self.assertRegex(manifest["version"], rf"^{VERSION}$")
