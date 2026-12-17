@@ -20,10 +20,12 @@ Find **Study Outline** in the Community themes browser under **Settings > Appear
 
 ## Source checks
 
-Run `python test_theme.py -v` with `tinycss2` and `cssselect2` installed. The checks cover stylesheet syntax, heading sizes, list marker styling, palette contrast, version metadata and local README links.
+For the unpublished source, run `python test_theme.py -v` with `tinycss2` and `cssselect2` installed. The checks cover stylesheet syntax, heading sizes, list marker styling, palette contrast, version metadata and local README links.
 
 See the [original design plan](PLAN.md) and the [MIT license](LICENSE).
 
+Run `python check_render.py` with Python Playwright and its Chromium browser installed to check both stylesheets in offline HTML fixtures. See the [desktop and mobile browser results](docs/ui-qa/2026-12-17/README.md) for coverage and screenshots.
+
 ## Next source version
 
-Source version 3.6.3. Warning fixes and smoke checks use the next source [manifest](next-release/manifest.json) and [stylesheet](next-release/theme.css). The root installation files remain at published version 3.6.2. This next version is not published.
+Source version 3.6.3. The smoke checks use the next source [manifest](next-release/manifest.json) and [stylesheet](next-release/theme.css). The root installation files remain at published version 3.6.2. This next version is not published.
