@@ -67,6 +67,7 @@ class ThemeTests(unittest.TestCase):
                     ("--text-normal", 4.5),
                     ("--text-muted", 4.5),
                     ("--link-color", 4.5),
+                    ("--icon-color", 3),
                     ("--background-modifier-border", 3),
                     ("--background-modifier-border-hover", 3),
                     ("--background-modifier-border-focus", 3),
